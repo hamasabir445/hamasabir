@@ -1,18 +1,28 @@
-# Hama Software Projects
+# Excel Cleaner
 
-Independent software development projects focused on:
+A small open-source Python desktop application for cleaning Excel tables, with English and Sorani Kurdish interface options.
 
-- Python applications
-- Automation tools
-- Business management systems
-- Desktop applications
-- Excel automation
-- Data processing tools
+## Features
+- Open an .xlsx workbook and select a worksheet.
+- Trim whitespace, remove duplicate rows, and search across all columns.
+- Reset edits and export the filtered data to a new workbook.
+- Preview up to 1,000 rows; export includes all matching rows.
 
-## Project Goal
+## Run
+Install Python 3.10+ (with Tkinter), then run:
 
-Develop useful software and share open-source tools with the developer community.
+```sh
+python -m pip install -r requirements.txt
+python excel_cleaner.py
+```
 
-## Developer
+## Limitations
+This is an initial prototype, not an established project with measured usage. It exports table data only, not original formatting, formulas, images, macros, or other worksheets. Keep the original file. The GUI has not yet been tested on Windows.
 
-Hama Sabir — Iraq.
+## Tests
+```sh
+python -m unittest test_excel_cleaner.py
+```
+
+## License
+MIT. Contributions and bug reports are welcome.
